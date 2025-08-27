@@ -1,0 +1,115 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  width: 80%;
+  max-width: 900px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.upload-section, .display-section {
+  flex: 1;
+  padding: 20px;
+}
+
+.upload-section {
+  border-right: 1px solid #ddd;
+}
+
+h2 {
+  margin-bottom: 15px;
+  font-size: 1.3em;
+  color: #333;
+}
+
+.file-label {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #3498db;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.file-input {
+  display: none;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background: #2ecc71;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #27ae60;
+}
+
+.error {
+  margin-top: 10px;
+  color: red;
+  font-size: 0.9em;
+}
+
+.display-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.display-section li {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 0.95em;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 15px;
+  font-size: 0.95em;
+  color: #555;
+}
+
+.loading .spinner {
+  width: 18px;
+  height: 18px;
+  border: 3px solid #ddd;
+  border-top: 3px solid #3498db;
+  border-radius: 50%;
+  margin-right: 10px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.hidden {
+  display: none;
+}
+
+#fileName {
+  font-size: 14px;
+  color: #333;
+  margin: 8px 0 0 0;
+}

@@ -1,0 +1,10 @@
+# Ignore extracted files
+/extracted/
+
+# Ignore uploaded files (if you have an uploads folder)
+/uploads/
+
+# Optional: Ignore OS or editor files
+*.log
+*.DS_Store
+Thumbs.db

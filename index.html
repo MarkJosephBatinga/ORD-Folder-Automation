@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZIP Upload & Extract</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Left side: Upload -->
+    <div class="upload-section">
+      <h2>Upload ZIP File</h2>
+        <form id="uploadForm" action="upload.php" method="post" enctype="multipart/form-data">
+            <label class="file-label">
+                <input type="file" name="file" id="fileInput" class="file-input" accept=".zip">
+                Choose ZIP File
+            </label>
+            <p id="fileName" class="file-name"></p> <!-- File name display -->
+            <button type="submit">Upload & Extract</button>
+            <p id="error" class="error"></p>
+        </form>
+    </div>
+
+     <!-- Loading indicator -->
+    <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <span>Uploading & Extracting...</span>
+    </div>
+
+    <!-- Right side: Display extracted files -->
+    <div class="display-section">
+      <h2>Extracted Files</h2>
+      <ul id="fileList"></ul>
+    </div>
+  </div>
+
+  <!-- External JS file -->
+  <script src="script.js"></script>
+</body>
+</html>
